@@ -518,8 +518,8 @@ const ChatInterface = () => {
   return (
     <div className="flex h-screen overflow-hidden">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:block w-80 border-r border-border/40 bg-background/95 backdrop-blur-xl h-screen overflow-auto">
-        <div className="p-6">
+      <aside className="hidden lg:block w-72 xl:w-80 border-r border-border/40 bg-background/95 backdrop-blur-xl h-screen overflow-auto flex-shrink-0">
+        <div className="p-5">
           <div className="flex items-center gap-3 mb-8">
             <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
               <Zap className="w-6 h-6 text-primary-foreground" />
