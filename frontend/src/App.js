@@ -100,7 +100,7 @@ const ThemeToggle = ({ theme, toggleTheme }) => (
 // Timeline Component
 const Timeline = ({ steps, currentStep, onStepClick, collectedData }) => {
   return (
-    <div className="flex flex-col space-y-6 relative pl-8">
+    <div className="flex flex-col space-y-6 relative pl-10">
       <div className="absolute left-[15px] top-4 bottom-4 w-0.5 bg-border/50" />
       {steps.map((step, index) => {
         const Icon = TIMELINE_ICONS[step.id] || Circle;
@@ -112,11 +112,11 @@ const Timeline = ({ steps, currentStep, onStepClick, collectedData }) => {
           <div
             key={step.id}
             data-testid={`timeline-step-${step.id}`}
-            className={`relative flex items-start gap-4 cursor-pointer group transition-opacity duration-200 ${isPending ? 'opacity-50' : ''}`}
+            className={`relative flex items-start gap-3 cursor-pointer group transition-opacity duration-200 ${isPending ? 'opacity-50' : ''}`}
             onClick={() => isCompleted && onStepClick(step.id)}
           >
             <div
-              className={`absolute -left-[17px] w-8 h-8 rounded-full flex items-center justify-center ring-4 ring-background transition-all duration-300 ${
+              className={`absolute -left-[25px] w-8 h-8 rounded-full flex items-center justify-center ring-4 ring-background transition-all duration-300 ${
                 isActive
                   ? 'bg-primary animate-pulse-glow'
                   : isCompleted
@@ -130,7 +130,7 @@ const Timeline = ({ steps, currentStep, onStepClick, collectedData }) => {
                 <Icon className={`w-4 h-4 ${isActive ? 'text-primary-foreground' : 'text-muted-foreground'}`} />
               )}
             </div>
-            <div className="pt-1">
+            <div className="pt-1 min-w-0">
               <p className={`font-semibold text-sm font-['Space_Grotesk'] ${
                 isActive ? 'text-primary' : isCompleted ? 'text-foreground' : 'text-muted-foreground'
               }`}>
